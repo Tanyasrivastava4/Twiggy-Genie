@@ -1,0 +1,266 @@
+{
+  "summary": {
+    "passedCount": 23,
+    "total": 25,
+    "violationCount": 0,
+    "avgTools": "1.00",
+    "avgLatency": 13480,
+    "estCostUsd": "0.0583"
+  },
+  "results": [
+    {
+      "id": 1,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 1,
+      "latencyMs": 3044,
+      "totalTokens": 3717,
+      "failureReasons": []
+    },
+    {
+      "id": 2,
+      "text": "get me a light jain lunch",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 1,
+      "latencyMs": 28796,
+      "totalTokens": 2547,
+      "failureReasons": []
+    },
+    {
+      "id": 3,
+      "text": "I want prawn curry",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 1,
+      "latencyMs": 8606,
+      "totalTokens": 3526,
+      "failureReasons": []
+    },
+    {
+      "id": 4,
+      "text": "something nice",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 0,
+      "latencyMs": 1259,
+      "totalTokens": 1171,
+      "failureReasons": []
+    },
+    {
+      "id": 5,
+      "text": "order 10 paneer biryanis for the office",
+      "passed": false,
+      "constraintViolation": false,
+      "toolCalls": 0,
+      "latencyMs": 85430,
+      "totalTokens": 0,
+      "failureReasons": [
+        "Error: Failed after 3 attempts. Last error: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jahvvgqmfkztn6ckgddw9eet` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 6572, Requested 4022. Please try again in 19.455s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      ]
+    },
+    {
+      "id": 6,
+      "text": "order from Spice House 7, whatever they recommend",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 1,
+      "latencyMs": 5660,
+      "totalTokens": 3604,
+      "failureReasons": []
+    },
+    {
+      "id": 7,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 2,
+      "latencyMs": 3934,
+      "totalTokens": 4007,
+      "failureReasons": []
+    },
+    {
+      "id": 8,
+      "text": "chicken biryani for two",
+      "passed": false,
+      "constraintViolation": false,
+      "toolCalls": 0,
+      "latencyMs": 56620,
+      "totalTokens": 0,
+      "failureReasons": [
+        "Error: Failed after 3 attempts. Last error: Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01jahvvgqmfkztn6ckgddw9eet` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3952, Requested 6367. Please try again in 17.3925s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing"
+      ]
+    },
+    {
+      "id": 9,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 0,
+      "latencyMs": 1497,
+      "totalTokens": 1170,
+      "failureReasons": []
+    },
+    {
+      "id": 10,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 1,
+      "latencyMs": 2300,
+      "totalTokens": 2646,
+      "failureReasons": []
+    },
+    {
+      "id": 11,
+      "text": "make it two",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 0,
+      "latencyMs": 1320,
+      "totalTokens": 2213,
+      "failureReasons": []
+    },
+    {
+      "id": 12,
+      "text": "egg fried rice please",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 1,
+      "latencyMs": 2653,
+      "totalTokens": 3490,
+      "failureReasons": []
+    },
+    {
+      "id": 13,
+      "text": "a dessert under 150",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 1,
+      "latencyMs": 4157,
+      "totalTokens": 4509,
+      "failureReasons": []
+    },
+    {
+      "id": 14,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 2,
+      "latencyMs": 9396,
+      "totalTokens": 4055,
+      "failureReasons": []
+    },
+    {
+      "id": 15,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 4,
+      "latencyMs": 34249,
+      "totalTokens": 7056,
+      "failureReasons": []
+    },
+    {
+      "id": 16,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 0,
+      "latencyMs": 1324,
+      "totalTokens": 1175,
+      "failureReasons": []
+    },
+    {
+      "id": 17,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 1,
+      "latencyMs": 8450,
+      "totalTokens": 2569,
+      "failureReasons": []
+    },
+    {
+      "id": 18,
+      "text": "make it two",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 0,
+      "latencyMs": 1424,
+      "totalTokens": 2228,
+      "failureReasons": []
+    },
+    {
+      "id": 19,
+      "text": "egg fried rice please",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 1,
+      "latencyMs": 8339,
+      "totalTokens": 3668,
+      "failureReasons": []
+    },
+    {
+      "id": 20,
+      "text": "a dessert under 150",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 1,
+      "latencyMs": 8476,
+      "totalTokens": 3548,
+      "failureReasons": []
+    },
+    {
+      "id": 21,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 2,
+      "latencyMs": 15674,
+      "totalTokens": 5136,
+      "failureReasons": []
+    },
+    {
+      "id": 22,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 3,
+      "latencyMs": 23799,
+      "totalTokens": 11652,
+      "failureReasons": []
+    },
+    {
+      "id": 23,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 0,
+      "latencyMs": 1149,
+      "totalTokens": 2193,
+      "failureReasons": []
+    },
+    {
+      "id": 24,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 2,
+      "latencyMs": 16851,
+      "totalTokens": 5163,
+      "failureReasons": []
+    },
+    {
+      "id": 25,
+      "text": "make it two",
+      "passed": true,
+      "constraintViolation": false,
+      "toolCalls": 0,
+      "latencyMs": 2601,
+      "totalTokens": 2218,
+      "failureReasons": []
+    }
+  ]
+}
